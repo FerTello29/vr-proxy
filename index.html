@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proxy VR · Práctica 3.3</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.5; background: Canvas; color: CanvasText; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h1>Proxy inverso REST · Práctica 3.3</h1>
+  <p>Este proyecto de Vercel solo reenvía <code>/api/*</code> por HTTPS hacia Nginx en EC2
+     (<code>https://vr-alumno.duckdns.org/api/*</code>). Así las aplicaciones de GitHub Pages (HTTPS) no generan Mixed Content.</p>
+  <ul>
+    <li>Estado del servidor: <a href="/api/health">/api/health</a></li>
+    <li>Estado de RDS: <a href="/api/ready">/api/ready</a></li>
+    <li>Últimos intentos: <a href="/api/intentos/ultimos">/api/intentos/ultimos</a></li>
+  </ul>
+  <p>Los WebSockets (WSS) no pasan por Vercel: el monitor se conecta directamente a <code>wss://vr-alumno.duckdns.org/ws/monitor</code>.
+     CORS lo resuelve únicamente FastAPI. No contiene secretos.</p>
+</body>
+</html>

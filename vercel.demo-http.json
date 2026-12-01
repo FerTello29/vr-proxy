@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    {"source": "/api/health", "destination": "http://IP_ELASTICA/api/health"}
+  ]
+}
