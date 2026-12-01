@@ -2,16 +2,16 @@
 
 Proxy inverso de Vercel para la práctica 3.3 (solo REST).
 
-1. Sustituya `vr-alumno.duckdns.org` por su dominio en `vercel.json`.
+1. Sustituya `vr-fertello.duckdns.org` por su dominio en `vercel.json`.
 2. Vercel → Add New → Project → Import este repositorio → Framework Preset **Other** → Deploy.
 3. Pruebe:
 
 ```bash
-curl -i https://PROYECTO.vercel.app/api/health
+curl -i https://vr-proxy-kappa.vercel.app/api/health
 ```
 
 ```bash
-curl -i -X OPTIONS https://PROYECTO.vercel.app/api/intentos -H "Origin: https://USUARIO.github.io" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: authorization,content-type"
+curl -i -X OPTIONS https://vr-proxy-kappa.vercel.app/api/intentos -H "Origin: https://USUARIO.github.io" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: authorization,content-type"
 ```
 
 Se espera 2xx y `access-control-allow-origin: https://USUARIO.github.io` exacto.
